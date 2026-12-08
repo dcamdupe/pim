@@ -17,7 +17,7 @@ export class WestpacDownloader implements Downloader {
       await page.getByRole('textbox', { name: 'Customer ID' }).fill(config.westpacCustomerId);
       await page.getByRole('textbox', { name: 'Password' }).click();
       await page.getByRole('textbox', { name: 'Password' }).fill(config.westpacPassword);
-      await page.getByRole('button', { name: 'Sign in' }).click();
+      await page.getByRole('button', { name: 'Sign in', exact: true }).click();
       log('Signed in to Westpac Online');
       await page.getByRole('link', { name: config.westpacAccount }).click();
       await page.goto('https://banking.westpac.com.au/secure/banking/reportsandexports/home');

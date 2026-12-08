@@ -14,9 +14,6 @@ export interface Config {
   tmbankPassword: string;
   tmbankAccount: string;
   tmbankPimAccount: string;
-  amexUsername: string;
-  amexPassword: string;
-  amexPimAccount: string;
   pimBaseUrl: string;
   pimApiKey: string;
 }
@@ -45,9 +42,6 @@ export function loadConfig(): Config {
     tmbankPassword: process.env.TmbankPassword,
     tmbankAccount: process.env.TmbankAccount,
     tmbankPimAccount: process.env.TmbankPimAccount,
-    amexUsername: process.env.AmexUsername,
-    amexPassword: process.env.AmexPassword,
-    amexPimAccount: process.env.AmexPimAccount,
     pimBaseUrl: process.env.BaseUrl,
     pimApiKey: process.env.PimApiKey,
   };

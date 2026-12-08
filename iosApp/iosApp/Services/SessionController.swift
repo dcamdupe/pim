@@ -58,7 +58,7 @@ final class SessionController: ObservableObject {
                 return
             }
             let session = try await authService.refreshSession(refreshToken: refreshToken)
-            state = .signedIn(session)
+            completeSignIn(session)
         } catch KeychainError.userCancelled {
             // User dismissed the prompt - stay locked, no error.
         } catch GoogleLoginError.refreshFailed {
@@ -82,10 +82,16 @@ final class SessionController: ObservableObject {
             // Best-effort - if the Keychain write fails (e.g. no passcode set) the user simply
             // won't get the biometric shortcut next launch.
             try? KeychainStore.save(session.refreshToken, for: KeychainStore.refreshTokenKey)
-            state = .signedIn(session)
+            completeSignIn(session)
         } catch {
             errorMessage = "Could not sign in. Please try again."
         }
+    }
+
+    // Clears the cached transactions so the new session fetches fresh rather than reusing a pre-login copy.
+    private func completeSignIn(_ session: CognitoSession) {
+        TransactionsStore.clearStored()
+        state = .signedIn(session)
     }
 
     func signOut() {

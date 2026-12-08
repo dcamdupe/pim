@@ -86,7 +86,12 @@ final class TransactionsStore: ObservableObject {
         loadedAt = nil
         inFlightRefresh?.cancel()
         inFlightRefresh = nil
-        UserDefaults.standard.removeObject(forKey: Self.storageKey)
+        Self.clearStored()
+    }
+
+    // Drops the persisted cache without a store instance - called on sign-in so it starts fresh.
+    static func clearStored() {
+        UserDefaults.standard.removeObject(forKey: storageKey)
     }
 
     // MARK: - Persistence

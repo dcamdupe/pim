@@ -1,6 +1,6 @@
 using Microsoft.Extensions.Logging;
 
-namespace Pim.Api.IntegrationTests.Helpers;
+namespace Pfm.Api.IntegrationTests.Helpers;
 
 // Layers onto a WebApplicationFactory via ConfigureLogging(logging => logging.AddProvider(...)) to
 // capture real formatted log lines from the real pipeline (no mocking of ILogger call sites needed).

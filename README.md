@@ -1,4 +1,4 @@
-# PIM for David Cameron
+# PFM for David Cameron
 
 This creates a Personal Financial Manager specifically for one user.
 

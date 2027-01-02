@@ -1,4 +1,4 @@
-namespace Pim.Api.Repository;
+namespace Pfm.Api.Repository;
 
 public interface IRepository<T> where T : class
 {

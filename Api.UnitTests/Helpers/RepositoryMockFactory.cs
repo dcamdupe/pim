@@ -1,8 +1,8 @@
 using System.Reflection;
 using Moq;
-using Pim.Api.Repository;
+using Pfm.Api.Repository;
 
-namespace Pim.Api.UnitTests.Helpers;
+namespace Pfm.Api.UnitTests.Helpers;
 
 internal static class RepositoryMockFactory
 {

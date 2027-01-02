@@ -1,10 +1,10 @@
 using Moq;
-using Pim.Api.Data;
-using Pim.Api.Repository;
-using Pim.Api.Services;
-using Pim.Api.UnitTests.Helpers;
+using Pfm.Api.Data;
+using Pfm.Api.Repository;
+using Pfm.Api.Services;
+using Pfm.Api.UnitTests.Helpers;
 
-namespace Pim.Api.UnitTests.Services;
+namespace Pfm.Api.UnitTests.Services;
 
 public class InternalTransferMatcherTests
 {

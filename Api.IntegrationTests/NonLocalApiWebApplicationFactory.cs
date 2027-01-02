@@ -1,7 +1,7 @@
 using Microsoft.AspNetCore.Hosting;
 using Microsoft.AspNetCore.Mvc.Testing;
 
-namespace Pim.Api.IntegrationTests;
+namespace Pfm.Api.IntegrationTests;
 
 // Hosts the Api under a non-Local environment name (matching Production's auth wiring - see
 // ServiceMapping.AddCognitoAuthentication) so environment-gated behavior (LoginController

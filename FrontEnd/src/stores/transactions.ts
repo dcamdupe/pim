@@ -3,7 +3,7 @@ import { defineStore } from 'pinia'
 import { getTransactions, updateTransactions, type Transaction } from '../services/transactionsService'
 import { formatDateForApi } from '../utils/dateFormat'
 
-const STORAGE_KEY = 'pim.transactions'
+const STORAGE_KEY = 'pfm.transactions'
 const EXPIRY_MS = 10 * 60 * 1000
 
 interface StoredTransactions {

@@ -11,7 +11,7 @@ struct DashboardView: View {
     init(
         transactionsStore: TransactionsStore,
         settingsStore: SettingsStore,
-        api: PimApiClient? = nil,
+        api: PfmApiClient? = nil,
         onSignOut: (() -> Void)? = nil
     ) {
         self.onSignOut = onSignOut
@@ -46,7 +46,7 @@ struct DashboardView: View {
                     .frame(width: 20, height: 20)
                     .background(DashboardTheme.accent)
                     .clipShape(RoundedRectangle(cornerRadius: 6))
-                Text("Pim")
+                Text("PFM")
                     .font(.system(size: 13.5, weight: .heavy, design: .rounded))
                     .foregroundColor(DashboardTheme.ink2)
             }

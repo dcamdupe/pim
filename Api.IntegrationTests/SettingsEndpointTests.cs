@@ -4,12 +4,12 @@ using System.Net.Http.Json;
 using System.Text.Json;
 using System.Text.Json.Serialization;
 using Microsoft.Extensions.DependencyInjection;
-using Pim.Api.Auth;
-using Pim.Api.Controllers;
-using Pim.Api.Data;
-using Pim.Api.Repository;
+using Pfm.Api.Auth;
+using Pfm.Api.Controllers;
+using Pfm.Api.Data;
+using Pfm.Api.Repository;
 
-namespace Pim.Api.IntegrationTests;
+namespace Pfm.Api.IntegrationTests;
 
 public sealed class SettingsEndpointTests : IClassFixture<ApiWebApplicationFactory>, IAsyncLifetime
 {

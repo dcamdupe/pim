@@ -1,7 +1,7 @@
 using System.Net;
 using Microsoft.AspNetCore.Mvc.Testing;
 
-namespace Pim.Api.IntegrationTests;
+namespace Pfm.Api.IntegrationTests;
 
 public sealed class EnvironmentGatingTests : IClassFixture<NonLocalApiWebApplicationFactory>
 {

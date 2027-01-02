@@ -9,13 +9,13 @@ export interface Config {
   westpacCustomerId: string;
   westpacPassword: string;
   westpacAccount: string;
-  westpacPimAccount: string;
+  westpacPfmAccount: string;
   tmbankMemberNumber: string;
   tmbankPassword: string;
   tmbankAccount: string;
-  tmbankPimAccount: string;
-  pimBaseUrl: string;
-  pimApiKey: string;
+  tmbankPfmAccount: string;
+  pfmBaseUrl: string;
+  pfmApiKey: string;
 }
 
 // Fails fast (naming every missing one) rather than letting a blank value silently reach
@@ -37,13 +37,13 @@ export function loadConfig(): Config {
     westpacCustomerId: process.env.WestpacCustomerId,
     westpacPassword: process.env.WestpacPassword,
     westpacAccount: process.env.WestpacAccount,
-    westpacPimAccount: process.env.WestpacPimAccount,
+    westpacPfmAccount: process.env.WestpacPimAccount,
     tmbankMemberNumber: process.env.TmbankMemberNumber,
     tmbankPassword: process.env.TmbankPassword,
     tmbankAccount: process.env.TmbankAccount,
-    tmbankPimAccount: process.env.TmbankPimAccount,
-    pimBaseUrl: process.env.BaseUrl,
-    pimApiKey: process.env.PimApiKey,
+    tmbankPfmAccount: process.env.TmbankPimAccount,
+    pfmBaseUrl: process.env.BaseUrl,
+    pfmApiKey: process.env.PimApiKey,
   };
 
   return assertComplete(values, '.env');

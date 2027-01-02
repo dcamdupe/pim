@@ -6,7 +6,7 @@ import { useAuthStore } from '../../FrontEnd/src/stores/auth'
 import { useTransactionsRefresh } from '../../FrontEnd/src/composables/useTransactionsRefresh'
 import * as transactionsService from '../../FrontEnd/src/services/transactionsService'
 
-const STORAGE_KEY = 'pim.transactions'
+const STORAGE_KEY = 'pfm.transactions'
 
 function base64UrlEncode(input: string): string {
   return btoa(input).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '')

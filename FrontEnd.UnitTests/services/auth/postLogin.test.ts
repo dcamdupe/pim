@@ -5,7 +5,7 @@ import { useTransactionsStore } from '../../../FrontEnd/src/stores/transactions'
 import { useSettingsStore } from '../../../FrontEnd/src/stores/settings'
 import * as transactionDescriptionsService from '../../../FrontEnd/src/services/transactionDescriptionsService'
 
-const STORAGE_KEY = 'pim.transactions'
+const STORAGE_KEY = 'pfm.transactions'
 
 describe('warmCachesAfterLogin', () => {
   beforeEach(() => {

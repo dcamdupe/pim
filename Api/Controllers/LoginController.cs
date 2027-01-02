@@ -1,9 +1,9 @@
 using System.Security.Claims;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
-using Pim.Api.Auth;
+using Pfm.Api.Auth;
 
-namespace Pim.Api.Controllers;
+namespace Pfm.Api.Controllers;
 
 [ApiController]
 public sealed class LoginController : ControllerBase

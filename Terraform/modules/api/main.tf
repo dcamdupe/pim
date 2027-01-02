@@ -92,7 +92,7 @@ resource "aws_lambda_function" "api" {
   # Amazon.Lambda.AspNetCoreServer.Hosting's AddAWSLambdaHosting auto-detects
   # the entry point at startup - no Class::Method handler string needed,
   # just the assembly name.
-  handler = "Pim.Api"
+  handler = "Pfm.Api"
   runtime = "dotnet10"
   timeout = 30
   # Lambda CPU scales with memory; 128MB starved .NET cold starts (UBE-120: ~12s uploads).

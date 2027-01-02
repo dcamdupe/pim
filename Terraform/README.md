@@ -1,6 +1,6 @@
 # Terraform
 
-Infrastructure as code for PIM's AWS deployment: a VPC with private subnets (NACLs, Security
+Infrastructure as code for PFM's AWS deployment: a VPC with private subnets (NACLs, Security
 Groups, VPC endpoints), a CloudFront + S3 frontend, a DynamoDB users table, and an HTTP API
 Gateway + Lambda backend.
 
@@ -210,7 +210,7 @@ rate, with a trace map node for the function.
 What it does **not** show, and why:
 
 - **No DynamoDB (or other downstream) subsegments.** That needs an in-process tracer. The AWS
-  X-Ray SDK for .NET doesn't support AWS SDK for .NET v4 (which `Pim.Api` uses) and is entering
+  X-Ray SDK for .NET doesn't support AWS SDK for .NET v4 (which `Pfm.Api` uses) and is entering
   maintenance mode; adding downstream spans would mean the ADOT/OpenTelemetry Lambda layer,
   which was ruled out on cost/cold-start grounds. Per-op DynamoDB latency is still logged as
   `elapsedMs` by `DynamoDbRepository` - query it in CloudWatch Logs Insights.

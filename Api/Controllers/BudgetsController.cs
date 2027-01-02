@@ -1,11 +1,11 @@
 using System.Security.Claims;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
-using Pim.Api.Data;
-using Pim.Api.Repository;
-using Pim.Api.Services;
+using Pfm.Api.Data;
+using Pfm.Api.Repository;
+using Pfm.Api.Services;
 
-namespace Pim.Api.Controllers;
+namespace Pfm.Api.Controllers;
 
 // Recurring monthly per-category budgets (UBE-119) and recommendations for them (UBE-123).
 [ApiController]

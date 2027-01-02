@@ -1,8 +1,8 @@
 using System.Net;
 using System.Net.Http.Json;
-using Pim.Api.Controllers;
+using Pfm.Api.Controllers;
 
-namespace Pim.Api.IntegrationTests;
+namespace Pfm.Api.IntegrationTests;
 
 public sealed class RootEndpointTests : IClassFixture<ApiWebApplicationFactory>
 {

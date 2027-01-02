@@ -52,7 +52,7 @@ struct InsightsView: View {
                     .frame(width: 20, height: 20)
                     .background(DashboardTheme.accent)
                     .clipShape(RoundedRectangle(cornerRadius: 6))
-                Text("Pim")
+                Text("PFM")
                     .font(.system(size: 13.5, weight: .heavy, design: .rounded))
                     .foregroundColor(DashboardTheme.ink2)
             }

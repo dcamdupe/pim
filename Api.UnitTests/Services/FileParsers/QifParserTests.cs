@@ -1,7 +1,7 @@
 using System.Text;
-using Pim.Api.Services.FileParsers;
+using Pfm.Api.Services.FileParsers;
 
-namespace Pim.Api.UnitTests.Services.FileParsers;
+namespace Pfm.Api.UnitTests.Services.FileParsers;
 
 // Fixture shapes are drawn from four real example exports: TMBank.qif, amex.qif,
 // Macquarie Offset.qif, Westpac Card.qif.

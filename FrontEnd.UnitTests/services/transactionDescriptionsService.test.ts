@@ -8,7 +8,7 @@ import {
 } from '../../FrontEnd/src/services/transactionDescriptionsService'
 import { useAuthStore } from '../../FrontEnd/src/stores/auth'
 
-const STORAGE_KEY = 'pim.transactionDescriptions'
+const STORAGE_KEY = 'pfm.transactionDescriptions'
 
 const stats: TransactionDescriptionStat[] = [
   { description: 'Coffee Shop', transactionCount: 2, unclassifiedCount: 1 },

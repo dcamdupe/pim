@@ -1,6 +1,6 @@
 using System.Security.Claims;
 
-namespace Pim.Api.Auth;
+namespace Pfm.Api.Auth;
 
 // Cognito's "sub" claim is an opaque user id, not the email - every controller keys the
 // authenticated user off ClaimTypes.NameIdentifier expecting an email (matching User.Email, the

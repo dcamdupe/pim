@@ -1,6 +1,6 @@
-using Pim.Api.Data;
+using Pfm.Api.Data;
 
-namespace Pim.Api.Services;
+namespace Pfm.Api.Services;
 
 // Every stat mutation for a description's classified/unclassified count goes through this one
 // place, since the same description can be reached from several different update paths.

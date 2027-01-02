@@ -1,6 +1,6 @@
-using Pim.Api.Data;
+using Pfm.Api.Data;
 
-namespace Pim.Api.Services;
+namespace Pfm.Api.Services;
 
 // Validates a PUT /budgets payload against the user's categories (UBE-119).
 public static class BudgetValidator

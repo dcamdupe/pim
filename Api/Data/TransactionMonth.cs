@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
-using Pim.Api.Repository;
+using Pfm.Api.Repository;
 
-namespace Pim.Api.Data;
+namespace Pfm.Api.Data;
 
 public sealed class TransactionMonth
 {

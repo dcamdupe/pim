@@ -25,7 +25,7 @@
           <mxGeometry x="290" y="420" width="180" height="40" as="geometry" />
         </mxCell>
 
-        <mxCell id="apiGroup" value="Api &#8212; .NET Core Web API (Pim.Api)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;verticalAlign=top;fontStyle=1;fontSize=13;spacingTop=8;" vertex="1" parent="1">
+        <mxCell id="apiGroup" value="Api &#8212; .NET Core Web API (Pfm.Api)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;verticalAlign=top;fontStyle=1;fontSize=13;spacingTop=8;" vertex="1" parent="1">
           <mxGeometry x="580" y="140" width="280" height="420" as="geometry" />
         </mxCell>
         <mxCell id="apiAuth" value="Auth / JWT validation middleware" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">

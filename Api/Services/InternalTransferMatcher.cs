@@ -1,7 +1,7 @@
-using Pim.Api.Data;
-using Pim.Api.Repository;
+using Pfm.Api.Data;
+using Pfm.Api.Repository;
 
-namespace Pim.Api.Services;
+namespace Pfm.Api.Services;
 
 public sealed class InternalTransferMatcher : IInternalTransferMatcher
 {

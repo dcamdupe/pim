@@ -1,4 +1,4 @@
-namespace Pim.Api.Data;
+namespace Pfm.Api.Data;
 
 // A recurring monthly budget for one Expense category (UBE-119). Stored on User.Budgets.
 public sealed class Budget

@@ -1,6 +1,6 @@
 import type { AmountSign } from './transactionFilters'
 
-const STORAGE_KEY = 'pim.transactionFilters'
+const STORAGE_KEY = 'pfm.transactionFilters'
 
 // `month:YYYY-MM` is a dynamic option (one per recent-month entry, e.g. "month:2026-06") - see
 // transactionDateRange.ts's recentMonthOptions().

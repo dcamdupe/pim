@@ -1,8 +1,8 @@
-using Pim.Api.Auth;
-using Pim.Api.Data;
-using Pim.Api.UnitTests.Helpers;
+using Pfm.Api.Auth;
+using Pfm.Api.Data;
+using Pfm.Api.UnitTests.Helpers;
 
-namespace Pim.Api.UnitTests.Auth;
+namespace Pfm.Api.UnitTests.Auth;
 
 public class AuthenticationLocalTests
 {

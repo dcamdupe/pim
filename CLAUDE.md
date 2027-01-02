@@ -4,12 +4,12 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project
 
-PIM — a personal finance manager for a single user (David Cameron). Early-stage: `Api/` and `FrontEnd/` are currently scaffolds, not yet wired to real domain logic.
+PFM — a personal finance manager for a single user (David Cameron). Early-stage: `Api/` and `FrontEnd/` are currently scaffolds, not yet wired to real domain logic.
 
-- `Api/` — .NET Core Web API (`Pim.Api`, targets `net10.0`), backed by DynamoDB via a generic `IRepository<T>`/`DynamoDbRepository<T>` (a local DynamoDB Local emulator container stands in for real DynamoDB in local dev).
-- `Api.UnitTests/` — xUnit unit test project (`Pim.Api.UnitTests`) referencing `Api`.
-- `Api.IntegrationTests/` — xUnit functional test project (`Pim.Api.IntegrationTests`), hosting `Api` in-process via `WebApplicationFactory<Program>` and hitting real endpoints (against a real local DynamoDB Local emulator). Every API endpoint must be covered by a functional test here.
-- `Pim.sln` ties `Api`, `Api.UnitTests`, and `Api.IntegrationTests` together — build/test from the repo root.
+- `Api/` — .NET Core Web API (`Pfm.Api`, targets `net10.0`), backed by DynamoDB via a generic `IRepository<T>`/`DynamoDbRepository<T>` (a local DynamoDB Local emulator container stands in for real DynamoDB in local dev).
+- `Api.UnitTests/` — xUnit unit test project (`Pfm.Api.UnitTests`) referencing `Api`.
+- `Api.IntegrationTests/` — xUnit functional test project (`Pfm.Api.IntegrationTests`), hosting `Api` in-process via `WebApplicationFactory<Program>` and hitting real endpoints (against a real local DynamoDB Local emulator). Every API endpoint must be covered by a functional test here.
+- `Pfm.sln` ties `Api`, `Api.UnitTests`, and `Api.IntegrationTests` together — build/test from the repo root.
 - `FrontEnd/` — Vue 3 + TypeScript + Vite SPA, with `vue-router` and `pinia`.
 - `FrontEnd.UnitTests/` — Vitest unit test project (own `package.json`/`node_modules`, not a workspace of `FrontEnd/`), importing source from `FrontEnd/src` via relative paths, with a directory layout mirroring it (e.g. `FrontEnd.UnitTests/services/authService.test.ts` covers `FrontEnd/src/services/authService.ts`).
 - `FunctionalTests/` — TypeScript + Playwright end-to-end tests (own `package.json`/`node_modules`), driving the real FrontEnd + Api + DynamoDB Local stack in a browser. See `FunctionalTests/README.md` for prerequisites.
@@ -28,7 +28,7 @@ unless you specifically only need one of the two running.
 - Build: `dotnet build`
 - Run: `dotnet run --project Api`
 - Test: `dotnet test`
-- `TreatWarningsAsErrors` is enabled on `Pim.Api` — analyzer warnings fail the build.
+- `TreatWarningsAsErrors` is enabled on `Pfm.Api` — analyzer warnings fail the build.
 - Requires a local DynamoDB Local emulator (`http://localhost:8000` by default, see `Api/appsettings.Local.json` and `scripts/setup_local.sh`). `Api.IntegrationTests` also needs it running since it exercises the real endpoints/DB, not mocks.
 - New endpoints must have a corresponding functional test added to `Api.IntegrationTests`.
 - Every authenticated endpoint must have an entry in `Api.IntegrationTests/AuthorizationTests.cs`'s

@@ -1,6 +1,6 @@
 using System.Net;
 
-namespace Pim.Api.IntegrationTests;
+namespace Pfm.Api.IntegrationTests;
 
 public sealed class AuthorizationTests : IClassFixture<ApiWebApplicationFactory>
 {

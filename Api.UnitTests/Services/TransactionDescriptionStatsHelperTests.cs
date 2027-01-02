@@ -1,7 +1,7 @@
-using Pim.Api.Data;
-using Pim.Api.Services;
+using Pfm.Api.Data;
+using Pfm.Api.Services;
 
-namespace Pim.Api.UnitTests.Services;
+namespace Pfm.Api.UnitTests.Services;
 
 public class TransactionDescriptionStatsHelperTests
 {

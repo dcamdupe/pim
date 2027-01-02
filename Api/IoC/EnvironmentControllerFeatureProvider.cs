@@ -1,8 +1,8 @@
 using System.Reflection;
 using Microsoft.AspNetCore.Mvc.Controllers;
-using Pim.Api.Controllers;
+using Pfm.Api.Controllers;
 
-namespace Pim.Api.IoC;
+namespace Pfm.Api.IoC;
 
 // LoginController's email/password endpoints are local-dev-only - Cognito's Hosted UI
 // handles login everywhere else. Removing the controller here means the routes genuinely don't

@@ -94,7 +94,7 @@ final class InsightsViewModel: ObservableObject {
                 selectedKey = SpendingInsights.defaultMonth(today: DashboardMetrics.today(), availableKeys: availableKeys)
             }
             state = .loaded
-        } catch PimApiError.unauthorized {
+        } catch PfmApiError.unauthorized {
             state = .sessionExpired
         } catch {
             state = transactionsStore.transactions.isEmpty ? .failed : .loaded

@@ -1,12 +1,12 @@
 using System.Security.Claims;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
-using Pim.Api.Auth;
-using Pim.Api.Data;
-using Pim.Api.Repository;
-using Pim.Api.Services;
+using Pfm.Api.Auth;
+using Pfm.Api.Data;
+using Pfm.Api.Repository;
+using Pfm.Api.Services;
 
-namespace Pim.Api.Controllers;
+namespace Pfm.Api.Controllers;
 
 [ApiController]
 [Authorize]

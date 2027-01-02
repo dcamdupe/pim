@@ -1,6 +1,6 @@
 using Microsoft.AspNetCore.Mvc;
 
-namespace Pim.Api.Controllers;
+namespace Pfm.Api.Controllers;
 
 [ApiController]
 public sealed class RootController : ControllerBase

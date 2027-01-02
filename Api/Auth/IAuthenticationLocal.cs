@@ -1,4 +1,4 @@
-namespace Pim.Api.Auth;
+namespace Pfm.Api.Auth;
 
 public interface IAuthenticationLocal
 {

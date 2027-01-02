@@ -4,7 +4,7 @@ using System.Text;
 using Microsoft.Extensions.Options;
 using Microsoft.IdentityModel.Tokens;
 
-namespace Pim.Api.Auth;
+namespace Pfm.Api.Auth;
 
 public sealed class JwtTokenGenerator : IJwtTokenGenerator
 {

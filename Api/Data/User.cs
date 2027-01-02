@@ -1,6 +1,6 @@
-using Pim.Api.Repository;
+using Pfm.Api.Repository;
 
-namespace Pim.Api.Data;
+namespace Pfm.Api.Data;
 
 public sealed class User
 {

@@ -1,7 +1,7 @@
 import { cognitoConfig } from '../../config/auth'
 import { deriveCodeChallenge, generateCodeVerifier } from './pkce'
 
-const VERIFIER_STORAGE_KEY = 'pim.auth.pkce_verifier'
+const VERIFIER_STORAGE_KEY = 'pfm.auth.pkce_verifier'
 
 export class GoogleLoginFailedError extends Error {
   constructor() {

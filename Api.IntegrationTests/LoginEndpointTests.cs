@@ -2,11 +2,11 @@ using System.Net;
 using System.Net.Http.Headers;
 using System.Net.Http.Json;
 using Microsoft.Extensions.DependencyInjection;
-using Pim.Api.Controllers;
-using Pim.Api.Data;
-using Pim.Api.Repository;
+using Pfm.Api.Controllers;
+using Pfm.Api.Data;
+using Pfm.Api.Repository;
 
-namespace Pim.Api.IntegrationTests;
+namespace Pfm.Api.IntegrationTests;
 
 public sealed class LoginEndpointTests : IClassFixture<ApiWebApplicationFactory>, IAsyncLifetime
 {

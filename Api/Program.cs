@@ -3,8 +3,8 @@ using Amazon.Lambda.AspNetCoreServer;
 using Amazon.Lambda.AspNetCoreServer.Hosting;
 using Amazon.Lambda.Core;
 using Microsoft.AspNetCore.Mvc.Controllers;
-using Pim.Api.IoC;
-using Pim.Api.Middleware;
+using Pfm.Api.IoC;
+using Pfm.Api.Middleware;
 
 var builder = WebApplication.CreateBuilder(args);
 

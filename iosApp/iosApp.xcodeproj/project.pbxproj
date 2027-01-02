@@ -25,7 +25,7 @@
 		9E2FEBF5877583AF7BCA59DF /* SVGPath.swift in Sources */ = {isa = PBXBuildFile; fileRef = F47DE5664F145561A7A7EA8D /* SVGPath.swift */; };
 		A1B000010000000000000001 /* Transaction.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1A000010000000000000001 /* Transaction.swift */; };
 		A1B000010000000000000002 /* Settings.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1A000010000000000000002 /* Settings.swift */; };
-		A1B000010000000000000003 /* PimApiClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1A000010000000000000003 /* PimApiClient.swift */; };
+		A1B000010000000000000003 /* PfmApiClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1A000010000000000000003 /* PfmApiClient.swift */; };
 		A1B000010000000000000004 /* DashboardMetrics.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1A000010000000000000004 /* DashboardMetrics.swift */; };
 		A1B000010000000000000005 /* DashboardTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1A000010000000000000005 /* DashboardTheme.swift */; };
 		A1B000010000000000000006 /* DashboardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1A000010000000000000006 /* DashboardViewModel.swift */; };
@@ -74,7 +74,7 @@
 		71059E551B44AE8996DE4322 /* CognitoAuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CognitoAuthService.swift; sourceTree = "<group>"; };
 		A1A000010000000000000001 /* Transaction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Transaction.swift; sourceTree = "<group>"; };
 		A1A000010000000000000002 /* Settings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Settings.swift; sourceTree = "<group>"; };
-		A1A000010000000000000003 /* PimApiClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PimApiClient.swift; sourceTree = "<group>"; };
+		A1A000010000000000000003 /* PfmApiClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PfmApiClient.swift; sourceTree = "<group>"; };
 		A1A000010000000000000004 /* DashboardMetrics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardMetrics.swift; sourceTree = "<group>"; };
 		A1A000010000000000000005 /* DashboardTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardTheme.swift; sourceTree = "<group>"; };
 		A1A000010000000000000006 /* DashboardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardViewModel.swift; sourceTree = "<group>"; };
@@ -232,7 +232,7 @@
 			children = (
 				33EDC0D0601A9C604FD8C204 /* PKCE.swift */,
 				71059E551B44AE8996DE4322 /* CognitoAuthService.swift */,
-				A1A000010000000000000003 /* PimApiClient.swift */,
+				A1A000010000000000000003 /* PfmApiClient.swift */,
 				A1A000030000000000000001 /* KeychainStore.swift */,
 				A1A000030000000000000002 /* BiometricAuth.swift */,
 				A1A000030000000000000003 /* SessionController.swift */,
@@ -343,7 +343,7 @@
 				9E2FEBF5877583AF7BCA59DF /* SVGPath.swift in Sources */,
 				A1B000010000000000000001 /* Transaction.swift in Sources */,
 				A1B000010000000000000002 /* Settings.swift in Sources */,
-				A1B000010000000000000003 /* PimApiClient.swift in Sources */,
+				A1B000010000000000000003 /* PfmApiClient.swift in Sources */,
 				A1B000010000000000000004 /* DashboardMetrics.swift in Sources */,
 				A1B000010000000000000005 /* DashboardTheme.swift in Sources */,
 				A1B000010000000000000006 /* DashboardViewModel.swift in Sources */,

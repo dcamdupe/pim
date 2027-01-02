@@ -1,6 +1,6 @@
-using Pim.Api.Repository;
+using Pfm.Api.Repository;
 
-namespace Pim.Api.Data;
+namespace Pfm.Api.Data;
 
 // Stored in its own table keyed by the key string, so authenticating a request is a single
 // GetItem on the presented key. User.ApiKey holds the same value for display and to find the

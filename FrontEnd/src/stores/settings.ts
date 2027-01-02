@@ -2,7 +2,7 @@ import { ref } from 'vue'
 import { defineStore } from 'pinia'
 import { getSettings, generateApiKey, type Account, type CategoryDefinition } from '../services/settingsService'
 
-const STORAGE_KEY = 'pim.settings'
+const STORAGE_KEY = 'pfm.settings'
 
 interface StoredSettings {
   accounts: Account[]

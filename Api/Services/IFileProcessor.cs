@@ -1,7 +1,7 @@
 using Microsoft.AspNetCore.Http;
-using Pim.Api.Data;
+using Pfm.Api.Data;
 
-namespace Pim.Api.Services;
+namespace Pfm.Api.Services;
 
 public interface IFileProcessor
 {

@@ -5,7 +5,7 @@ import {
   type DashboardFiltersState,
 } from '../../FrontEnd/src/utils/dashboardFilterStorage'
 
-const STORAGE_KEY = 'pim.dashboardFilters'
+const STORAGE_KEY = 'pfm.dashboardFilters'
 
 const filters: DashboardFiltersState = {
   month: '2026-06',
@@ -61,13 +61,13 @@ describe('dashboardFilterStorage', () => {
     })
 
     it('still loads filters stored before budgetCategory existed', () => {
-      localStorage.setItem('pim.dashboardFilters', JSON.stringify({ month: '2026-11', category: 'Dining' }))
+      localStorage.setItem('pfm.dashboardFilters', JSON.stringify({ month: '2026-11', category: 'Dining' }))
 
       expect(loadStoredDashboardFilters()).toEqual({ month: '2026-11', category: 'Dining' })
     })
 
     it('returns null when budgetCategory is not a string', () => {
-      localStorage.setItem('pim.dashboardFilters', JSON.stringify({ month: '2026-11', category: '', budgetCategory: 5 }))
+      localStorage.setItem('pfm.dashboardFilters', JSON.stringify({ month: '2026-11', category: '', budgetCategory: 5 }))
 
       expect(loadStoredDashboardFilters()).toBeNull()
     })
@@ -81,7 +81,7 @@ describe('dashboardFilterStorage', () => {
     })
 
     it('returns null when budgetProjectionFilter is not a string', () => {
-      localStorage.setItem('pim.dashboardFilters', JSON.stringify({ month: '2026-11', category: '', budgetProjectionFilter: 1 }))
+      localStorage.setItem('pfm.dashboardFilters', JSON.stringify({ month: '2026-11', category: '', budgetProjectionFilter: 1 }))
 
       expect(loadStoredDashboardFilters()).toBeNull()
     })

@@ -1,4 +1,4 @@
-namespace Pim.Api.Data;
+namespace Pfm.Api.Data;
 
 public sealed class Category
 {

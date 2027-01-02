@@ -1,6 +1,6 @@
-using Pim.Api.Auth;
+using Pfm.Api.Auth;
 
-namespace Pim.Api.UnitTests.Auth;
+namespace Pfm.Api.UnitTests.Auth;
 
 public class ApiKeyGeneratorTests
 {

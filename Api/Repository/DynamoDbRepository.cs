@@ -5,7 +5,7 @@ using System.Text.Json.Serialization;
 using Amazon.DynamoDBv2;
 using Amazon.DynamoDBv2.Model;
 
-namespace Pim.Api.Repository;
+namespace Pfm.Api.Repository;
 
 public sealed class DynamoDbRepository<T> : IRepository<T> where T : class
 {

@@ -17,6 +17,6 @@ jobs:
       - uses: actions/setup-dotnet@v6
         with:
           dotnet-version: "10.0.x"
-      - run: dotnet restore Pim.sln
+      - run: dotnet restore Pfm.sln
       - name: Fail on high/critical vulnerable NuGet packages
-        run: "! dotnet list Pim.sln package --vulnerable --include-transitive | grep -qiE 'high|critical'"
+        run: "! dotnet list Pfm.sln package --vulnerable --include-transitive | grep -qiE 'high|critical'"

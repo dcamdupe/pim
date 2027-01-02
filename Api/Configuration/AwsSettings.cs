@@ -1,4 +1,4 @@
-namespace Pim.Api.Configuration;
+namespace Pfm.Api.Configuration;
 
 public sealed class AwsSettings
 {

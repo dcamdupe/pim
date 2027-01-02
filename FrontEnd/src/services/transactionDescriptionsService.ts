@@ -1,7 +1,7 @@
 import { useAuthStore } from '../stores/auth'
 
 const API_BASE_URL = import.meta.env.VITE_API_BASE_URL
-const STORAGE_KEY = 'pim.transactionDescriptions'
+const STORAGE_KEY = 'pfm.transactionDescriptions'
 
 export interface TransactionDescriptionStat {
   description: string

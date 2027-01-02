@@ -5,14 +5,14 @@ using Microsoft.AspNetCore.Hosting;
 using Microsoft.AspNetCore.Mvc.Testing;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Logging;
-using Pim.Api.Auth;
-using Pim.Api.Controllers;
-using Pim.Api.Data;
-using Pim.Api.IntegrationTests.Helpers;
-using Pim.Api.Middleware;
-using Pim.Api.Repository;
+using Pfm.Api.Auth;
+using Pfm.Api.Controllers;
+using Pfm.Api.Data;
+using Pfm.Api.IntegrationTests.Helpers;
+using Pfm.Api.Middleware;
+using Pfm.Api.Repository;
 
-namespace Pim.Api.IntegrationTests;
+namespace Pfm.Api.IntegrationTests;
 
 public sealed class RequestResponseLoggingTests : IClassFixture<ApiWebApplicationFactory>, IAsyncLifetime
 {

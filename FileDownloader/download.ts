@@ -3,16 +3,16 @@ import { loadConfig } from './config';
 import type { Downloader } from './downloaders/downloader';
 import { TmbankDownloader } from './downloaders/tmbank';
 import { WestpacDownloader } from './downloaders/westpac';
-import { PimClient } from './pim';
+import { PfmClient } from './pfm';
 import { log, logError } from './logger';
 
 async function main() {
   const config = loadConfig();
 
-  // Each downloader's export is filed under that bank's configured PIM account name.
-  const jobs: { downloader: Downloader; pimAccount: string }[] = [
-    { downloader: new WestpacDownloader(), pimAccount: config.westpacPimAccount },
-    { downloader: new TmbankDownloader(), pimAccount: config.tmbankPimAccount },
+  // Each downloader's export is filed under that bank's configured PFM account name.
+  const jobs: { downloader: Downloader; pfmAccount: string }[] = [
+    { downloader: new WestpacDownloader(), pfmAccount: config.westpacPfmAccount },
+    { downloader: new TmbankDownloader(), pfmAccount: config.tmbankPfmAccount },
   ];
 
   const startDate = process.env.StartDate;
@@ -23,16 +23,16 @@ async function main() {
 
   log(`Downloading transactions from ${startDate} to ${endDate}`);
 
-  const pim = new PimClient(config);
+  const pfm = new PfmClient(config);
 
-  for (const { downloader, pimAccount } of jobs) {
+  for (const { downloader, pfmAccount } of jobs) {
     log(`Running ${downloader.constructor.name}`);
     const savedPath = await downloader.download(config, startDate, endDate);
     const { size } = fs.statSync(savedPath);
     log(`Saved: ${savedPath} (${size} bytes)`);
 
-    await pim.uploadFile(savedPath, pimAccount);
-    log(`Uploaded to PIM account: ${pimAccount}`);
+    await pfm.uploadFile(savedPath, pfmAccount);
+    log(`Uploaded to PFM account: ${pfmAccount}`);
   }
 }
 

@@ -6,7 +6,7 @@ import { useAuthStore } from '../../FrontEnd/src/stores/auth'
 import { useSettingsRefresh } from '../../FrontEnd/src/composables/useSettingsRefresh'
 import * as settingsService from '../../FrontEnd/src/services/settingsService'
 
-const STORAGE_KEY = 'pim.settings'
+const STORAGE_KEY = 'pfm.settings'
 
 function base64UrlEncode(input: string): string {
   return btoa(input).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '')

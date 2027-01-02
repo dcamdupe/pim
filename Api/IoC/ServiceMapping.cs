@@ -7,13 +7,13 @@ using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.Extensions.Options;
 using Microsoft.IdentityModel.Tokens;
 using NLog.Web;
-using Pim.Api.Auth;
-using Pim.Api.Configuration;
-using Pim.Api.Repository;
-using Pim.Api.Services;
-using Pim.Api.Services.FileParsers;
+using Pfm.Api.Auth;
+using Pfm.Api.Configuration;
+using Pfm.Api.Repository;
+using Pfm.Api.Services;
+using Pfm.Api.Services.FileParsers;
 
-namespace Pim.Api.IoC;
+namespace Pfm.Api.IoC;
 
 public static class ServiceMapping
 {

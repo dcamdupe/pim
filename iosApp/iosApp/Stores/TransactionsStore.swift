@@ -14,14 +14,14 @@ final class TransactionsStore: ObservableObject {
     // only the transactions screen uses them.
     @Published private(set) var descriptions: [TransactionDescriptionStat] = []
 
-    private let api: PimApiClient
+    private let api: PfmApiClient
     private var inFlightRefresh: Task<Void, Error>?
 
-    private static let storageKey = "pim.transactions"
+    private static let storageKey = "pfm.transactions"
     private static let expiry: TimeInterval = 10 * 60
 
-    init(idToken: String, api: PimApiClient? = nil) {
-        self.api = api ?? PimApiClient(idToken: idToken)
+    init(idToken: String, api: PfmApiClient? = nil) {
+        self.api = api ?? PfmApiClient(idToken: idToken)
         if let stored = Self.loadStored() {
             transactions = stored.transactions
             loadedAt = stored.loadedAt

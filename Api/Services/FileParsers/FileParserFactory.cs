@@ -1,4 +1,4 @@
-namespace Pim.Api.Services.FileParsers;
+namespace Pfm.Api.Services.FileParsers;
 
 public sealed class FileParserFactory : IFileParserFactory
 {

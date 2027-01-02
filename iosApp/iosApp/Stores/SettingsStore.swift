@@ -11,13 +11,13 @@ final class SettingsStore: ObservableObject {
     @Published private(set) var minTransactionDate: String?
     @Published private(set) var loadedAt: Date?
 
-    private let api: PimApiClient
+    private let api: PfmApiClient
     private var inFlightRefresh: Task<Void, Error>?
 
-    private static let storageKey = "pim.settings"
+    private static let storageKey = "pfm.settings"
 
-    init(idToken: String, api: PimApiClient? = nil) {
-        self.api = api ?? PimApiClient(idToken: idToken)
+    init(idToken: String, api: PfmApiClient? = nil) {
+        self.api = api ?? PfmApiClient(idToken: idToken)
         if let stored = Self.loadStored() {
             accounts = stored.accounts
             categories = stored.categories

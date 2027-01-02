@@ -9,7 +9,7 @@ on:
       - "FunctionalTests/**"
       - "scripts/create_dynamodb_tables.sh"
       - "scripts/seed_test_login.sh"
-      - "Pim.sln"
+      - "Pfm.sln"
       - ".github/workflows/functional-tests.yml"
   pull_request:
     paths:
@@ -18,7 +18,7 @@ on:
       - "FunctionalTests/**"
       - "scripts/create_dynamodb_tables.sh"
       - "scripts/seed_test_login.sh"
-      - "Pim.sln"
+      - "Pfm.sln"
       - ".github/workflows/functional-tests.yml"
 
 jobs:

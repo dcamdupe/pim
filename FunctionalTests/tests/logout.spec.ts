@@ -16,7 +16,7 @@ test.describe('Logout', () => {
     await logoutItem.click();
 
     await expect(page).toHaveURL(/\/login$/);
-    const storedAuth = await page.evaluate(() => localStorage.getItem('pim.auth'));
+    const storedAuth = await page.evaluate(() => localStorage.getItem('pfm.auth'));
     expect(storedAuth).toBeNull();
 
     // Confirm the session is actually gone, not just the URL - a protected route should

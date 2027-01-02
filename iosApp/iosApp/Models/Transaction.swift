@@ -1,7 +1,7 @@
 import Foundation
 
 // One transaction as returned by GET /transactions. Mirrors FrontEnd/src/services/transactionsService.ts's
-// Transaction and the Api's Pim.Api.Data.Transaction (camelCase JSON, string enums, "yyyy-MM-dd" dates).
+// Transaction and the Api's Pfm.Api.Data.Transaction (camelCase JSON, string enums, "yyyy-MM-dd" dates).
 // Encodable too - PUT /transactions takes the whole object back (matching stores/transactions.ts's
 // `{ ...transaction, ...changes }`).
 struct Transaction: Codable, Identifiable, Equatable {

@@ -1,6 +1,6 @@
-using Pim.Api.Data;
+using Pfm.Api.Data;
 
-namespace Pim.Api.Services;
+namespace Pfm.Api.Services;
 
 // Recommends a monthly budget per Expense category from past spending (UBE-123).
 public static class BudgetRecommendationService

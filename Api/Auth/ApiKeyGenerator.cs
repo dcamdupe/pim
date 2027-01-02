@@ -1,6 +1,6 @@
 using System.Security.Cryptography;
 
-namespace Pim.Api.Auth;
+namespace Pfm.Api.Auth;
 
 // Generates the API key value: 40 characters of [a-z0-9], drawn from a cryptographic RNG.
 public static class ApiKeyGenerator

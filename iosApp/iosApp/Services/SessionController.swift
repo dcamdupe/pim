@@ -19,7 +19,7 @@ final class SessionController: ObservableObject {
     private let authService: CognitoAuthService
     private var hasAutoUnlocked = false
 
-    private static let unlockReason = "Unlock PIM"
+    private static let unlockReason = "Unlock PFM"
 
     init(authService: CognitoAuthService? = nil) {
         self.authService = authService ?? CognitoAuthService()

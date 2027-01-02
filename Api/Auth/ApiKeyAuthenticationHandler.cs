@@ -2,10 +2,10 @@ using System.Security.Claims;
 using System.Text.Encodings.Web;
 using Microsoft.AspNetCore.Authentication;
 using Microsoft.Extensions.Options;
-using Pim.Api.Data;
-using Pim.Api.Repository;
+using Pfm.Api.Data;
+using Pfm.Api.Repository;
 
-namespace Pim.Api.Auth;
+namespace Pfm.Api.Auth;
 
 // Authenticates a request by the X-Api-Key header against a stored ApiKey row. On success it
 // emits the same ClaimTypes.NameIdentifier = email claim the Bearer/Cognito principals carry,

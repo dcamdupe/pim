@@ -4,7 +4,7 @@ import { useSettingsStore } from '../../FrontEnd/src/stores/settings'
 import * as settingsService from '../../FrontEnd/src/services/settingsService'
 import type { Settings } from '../../FrontEnd/src/services/settingsService'
 
-const STORAGE_KEY = 'pim.settings'
+const STORAGE_KEY = 'pfm.settings'
 
 function makeSettings(overrides: Partial<Settings> = {}): Settings {
   return {

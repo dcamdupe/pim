@@ -1,14 +1,14 @@
 import Foundation
 
-enum PimApiError: Error {
+enum PfmApiError: Error {
     case unauthorized
     case requestFailed
 }
 
-// Thin client for the PIM Api. Auth is the Cognito id token as a Bearer header, exactly like
+// Thin client for the PFM Api. Auth is the Cognito id token as a Bearer header, exactly like
 // FrontEnd's authHeaders(). No refresh handling - a 401 surfaces as .unauthorized for the caller
 // to send the user back to login.
-struct PimApiClient {
+struct PfmApiClient {
     let idToken: String
     var baseURL: String = AuthConfig.apiBaseUrl
     var session: URLSession = .shared
@@ -90,7 +90,7 @@ struct PimApiClient {
         do {
             return try JSONDecoder().decode(T.self, from: data)
         } catch {
-            throw PimApiError.requestFailed
+            throw PfmApiError.requestFailed
         }
     }
 
@@ -105,13 +105,13 @@ struct PimApiClient {
 
         let (data, response) = try await session.data(for: request)
         guard let http = response as? HTTPURLResponse else {
-            throw PimApiError.requestFailed
+            throw PfmApiError.requestFailed
         }
         if http.statusCode == 401 {
-            throw PimApiError.unauthorized
+            throw PfmApiError.unauthorized
         }
         guard (200..<300).contains(http.statusCode) else {
-            throw PimApiError.requestFailed
+            throw PfmApiError.requestFailed
         }
         return data
     }

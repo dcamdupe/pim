@@ -1,4 +1,4 @@
-const STORAGE_KEY = 'pim.dashboardFilters'
+const STORAGE_KEY = 'pfm.dashboardFilters'
 
 const MONTH_KEY = /^\d{4}-\d{2}$/
 

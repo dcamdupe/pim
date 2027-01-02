@@ -1,7 +1,7 @@
 import { ref, computed } from 'vue'
 import { defineStore } from 'pinia'
 
-const STORAGE_KEY = 'pim.auth'
+const STORAGE_KEY = 'pfm.auth'
 
 interface StoredAuth {
   token: string

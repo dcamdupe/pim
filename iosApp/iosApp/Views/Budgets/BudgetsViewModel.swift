@@ -27,10 +27,10 @@ final class BudgetsViewModel: ObservableObject {
     @Published private(set) var saveError: String?
 
     private let settingsStore: SettingsStore
-    private let api: PimApiClient
+    private let api: PfmApiClient
     private var cancellables: Set<AnyCancellable> = []
 
-    init(settingsStore: SettingsStore, api: PimApiClient) {
+    init(settingsStore: SettingsStore, api: PfmApiClient) {
         self.settingsStore = settingsStore
         self.api = api
         // Re-render when categories change (e.g. a settings refresh elsewhere).
@@ -77,7 +77,7 @@ final class BudgetsViewModel: ObservableObject {
             savedAmounts = Dictionary(loaded.map { ($0.category, $0.amount) }, uniquingKeysWith: { first, _ in first })
             saved = false
             state = .loaded
-        } catch PimApiError.unauthorized {
+        } catch PfmApiError.unauthorized {
             state = .sessionExpired
         } catch {
             state = .failed
@@ -117,7 +117,7 @@ final class BudgetsViewModel: ObservableObject {
             try await api.saveBudgets(budgets)
             savedAmounts = Dictionary(budgets.map { ($0.category, $0.amount) }, uniquingKeysWith: { first, _ in first })
             saved = true
-        } catch PimApiError.unauthorized {
+        } catch PfmApiError.unauthorized {
             state = .sessionExpired
         } catch {
             saveError = "Could not save your budgets. Please try again."

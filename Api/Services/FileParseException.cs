@@ -1,4 +1,4 @@
-namespace Pim.Api.Services;
+namespace Pfm.Api.Services;
 
 public sealed class FileParseException : Exception
 {

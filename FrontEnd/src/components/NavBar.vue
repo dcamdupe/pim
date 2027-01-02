@@ -31,7 +31,7 @@ function onLogout() {
   <header class="navbar">
     <RouterLink to="/dashboard" class="logo">
       <span class="mark">P</span>
-      Pim
+      PFM
     </RouterLink>
 
     <nav class="tabs">

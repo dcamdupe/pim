@@ -8,7 +8,7 @@ on:
       - "Api.UnitTests/**"
       - "Api.IntegrationTests/**"
       - "scripts/create_dynamodb_tables.sh"
-      - "Pim.sln"
+      - "Pfm.sln"
       - ".github/workflows/dotnet.yml"
   pull_request:
     paths:
@@ -16,7 +16,7 @@ on:
       - "Api.UnitTests/**"
       - "Api.IntegrationTests/**"
       - "scripts/create_dynamodb_tables.sh"
-      - "Pim.sln"
+      - "Pfm.sln"
       - ".github/workflows/dotnet.yml"
 
 jobs:
@@ -28,10 +28,10 @@ jobs:
       - uses: actions/setup-dotnet@v6
         with:
           dotnet-version: "10.0.x"
-      - run: dotnet restore Pim.sln
-      - run: dotnet build Pim.sln --no-restore --configuration Release
+      - run: dotnet restore Pfm.sln
+      - run: dotnet build Pfm.sln --no-restore --configuration Release
       - name: Fail on critical vulnerable NuGet packages
-        run: "! dotnet list Pim.sln package --vulnerable --include-transitive | grep -qi critical"
+        run: "! dotnet list Pfm.sln package --vulnerable --include-transitive | grep -qi critical"
 
   test:
     name: Unit test
@@ -42,8 +42,8 @@ jobs:
       - uses: actions/setup-dotnet@v6
         with:
           dotnet-version: "10.0.x"
-      - run: dotnet restore Pim.sln
-      - run: dotnet test Api.UnitTests/Pim.Api.UnitTests.csproj --configuration Release
+      - run: dotnet restore Pfm.sln
+      - run: dotnet test Api.UnitTests/Pfm.Api.UnitTests.csproj --configuration Release
 
   integration-test:
     name: Integration test
@@ -60,5 +60,5 @@ jobs:
         with:
           dotnet-version: "10.0.x"
       - run: scripts/create_dynamodb_tables.sh
-      - run: dotnet restore Pim.sln
-      - run: dotnet test Api.IntegrationTests/Pim.Api.IntegrationTests.csproj --configuration Release
+      - run: dotnet restore Pfm.sln
+      - run: dotnet test Api.IntegrationTests/Pfm.Api.IntegrationTests.csproj --configuration Release

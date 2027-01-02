@@ -12,8 +12,8 @@ enum KeychainError: Error {
 // by a biometric access control so *reading* it triggers Face ID / Touch ID. Existence checks and
 // deletes don't prompt.
 enum KeychainStore {
-    static let refreshTokenKey = "pim.refreshToken"
-    private static let service = "com.uberconcept.pim.auth"
+    static let refreshTokenKey = "pfm.refreshToken"
+    private static let service = "com.uberconcept.pfm.auth"
 
     // Stores `value`, replacing any existing item for `key`. The item is bound to the currently
     // enrolled biometric set (`.biometryCurrentSet`) and to this device with a passcode set, so it

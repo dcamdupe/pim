@@ -4,7 +4,7 @@ import { useTransactionsStore } from '../../FrontEnd/src/stores/transactions'
 import * as transactionsService from '../../FrontEnd/src/services/transactionsService'
 import type { Transaction } from '../../FrontEnd/src/services/transactionsService'
 
-const STORAGE_KEY = 'pim.transactions'
+const STORAGE_KEY = 'pfm.transactions'
 
 function makeTransaction(overrides: Partial<Transaction> = {}): Transaction {
   return {

@@ -20,7 +20,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\Api\Pim.Api.csproj" />
+    <ProjectReference Include="..\Api\Pfm.Api.csproj" />
   </ItemGroup>
 
 </Project>

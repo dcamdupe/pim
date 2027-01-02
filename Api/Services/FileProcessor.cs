@@ -1,9 +1,9 @@
 using Microsoft.AspNetCore.Http;
-using Pim.Api.Data;
-using Pim.Api.Repository;
-using Pim.Api.Services.FileParsers;
+using Pfm.Api.Data;
+using Pfm.Api.Repository;
+using Pfm.Api.Services.FileParsers;
 
-namespace Pim.Api.Services;
+namespace Pfm.Api.Services;
 
 public sealed class FileProcessor : IFileProcessor
 {

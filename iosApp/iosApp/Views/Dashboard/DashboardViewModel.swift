@@ -31,19 +31,19 @@ final class DashboardViewModel: ObservableObject {
 
     private let transactionsStore: TransactionsStore
     private let settingsStore: SettingsStore
-    private let api: PimApiClient?
+    private let api: PfmApiClient?
     private var cancellables: Set<AnyCancellable> = []
 
-    private static let monthDefaultsKey = "pim.dashboard.month"
-    private static let budgetCategoryDefaultsKey = "pim.dashboard.budgetCategory"
-    private static let projectionFilterDefaultsKey = "pim.dashboard.budgetProjectionFilter"
+    private static let monthDefaultsKey = "pfm.dashboard.month"
+    private static let budgetCategoryDefaultsKey = "pfm.dashboard.budgetCategory"
+    private static let projectionFilterDefaultsKey = "pfm.dashboard.budgetProjectionFilter"
 
     // Month Budget card filter (UBE-125), defaulting to Top 5 Spend.
     @Published var projectionFilter: ProjectionFilter {
         didSet { UserDefaults.standard.set(projectionFilter.rawValue, forKey: Self.projectionFilterDefaultsKey) }
     }
 
-    init(transactionsStore: TransactionsStore, settingsStore: SettingsStore, api: PimApiClient? = nil) {
+    init(transactionsStore: TransactionsStore, settingsStore: SettingsStore, api: PfmApiClient? = nil) {
         self.transactionsStore = transactionsStore
         self.settingsStore = settingsStore
         self.api = api
@@ -153,7 +153,7 @@ final class DashboardViewModel: ObservableObject {
             _ = try await (transactionsCall, settingsCall)
             clampSelectedMonthToAvailable()
             state = .loaded
-        } catch PimApiError.unauthorized {
+        } catch PfmApiError.unauthorized {
             state = .sessionExpired
         } catch {
             state = transactions.isEmpty ? .failed : .loaded

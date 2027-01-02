@@ -5,7 +5,7 @@ import {
   type TransactionFiltersState,
 } from '../../FrontEnd/src/utils/transactionFilterStorage'
 
-const STORAGE_KEY = 'pim.transactionFilters'
+const STORAGE_KEY = 'pfm.transactionFilters'
 
 const filters: TransactionFiltersState = {
   range: 'threeMonths',

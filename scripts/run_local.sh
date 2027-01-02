@@ -31,7 +31,7 @@ kill_port "$API_HTTPS_PORT"
 kill_port "$FRONTEND_PORT"
 
 echo "Building Api..."
-dotnet build "$REPO_ROOT/Api/Pim.Api.csproj"
+dotnet build "$REPO_ROOT/Api/Pfm.Api.csproj"
 
 if [ ! -d "$REPO_ROOT/FrontEnd/node_modules" ]; then
   echo "Installing FrontEnd dependencies..."

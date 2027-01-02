@@ -25,7 +25,7 @@
 
   <!-- Api group -->
   <rect x="580" y="140" width="280" height="420" rx="8" fill="#d5e8d4" stroke="#82b366" />
-  <text x="720" y="160" text-anchor="middle" font-weight="bold">Api &#8212; .NET Core Web API (Pim.Api)</text>
+  <text x="720" y="160" text-anchor="middle" font-weight="bold">Api &#8212; .NET Core Web API (Pfm.Api)</text>
   <rect x="610" y="190" width="220" height="40" rx="6" fill="#ffffff" stroke="#82b366" />
   <text x="720" y="214" text-anchor="middle">Auth / JWT validation middleware</text>
   <rect x="610" y="250" width="220" height="40" rx="6" fill="#ffffff" stroke="#82b366" />

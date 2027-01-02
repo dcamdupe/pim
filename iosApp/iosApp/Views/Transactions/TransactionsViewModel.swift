@@ -98,7 +98,7 @@ final class TransactionsViewModel: ObservableObject {
             _ = try await (transactionsCall, settingsCall)
             try await transactionsStore.loadDescriptions()
             state = .loaded
-        } catch PimApiError.unauthorized {
+        } catch PfmApiError.unauthorized {
             state = .sessionExpired
         } catch {
             state = isEmpty ? .failed : .loaded
@@ -136,7 +136,7 @@ final class TransactionsViewModel: ObservableObject {
         defer { savingCategoryFor = nil }
         do {
             try await transactionsStore.setCategory(category, for: transaction)
-        } catch PimApiError.unauthorized {
+        } catch PfmApiError.unauthorized {
             state = .sessionExpired
         } catch {
             categorySaveError = "Could not save the category. Please try again."
@@ -176,7 +176,7 @@ final class TransactionsViewModel: ObservableObject {
                 descriptionStart: trimmedMatchPrefix, category: pending.category
             )
             pendingCategoryChange = nil
-        } catch PimApiError.unauthorized {
+        } catch PfmApiError.unauthorized {
             state = .sessionExpired
         } catch {
             categorySaveError = "Could not save the category. Please try again."
@@ -192,7 +192,7 @@ final class TransactionsViewModel: ObservableObject {
         do {
             try await transactionsStore.setCategory(pending.category, for: pending.transaction)
             pendingCategoryChange = nil
-        } catch PimApiError.unauthorized {
+        } catch PfmApiError.unauthorized {
             state = .sessionExpired
         } catch {
             categorySaveError = "Could not save the category. Please try again."

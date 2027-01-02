@@ -8,7 +8,7 @@ import {
 } from '../../../FrontEnd/src/services/auth/cognitoAuthService'
 import { cognitoConfig } from '../../../FrontEnd/src/config/auth'
 
-const VERIFIER_STORAGE_KEY = 'pim.auth.pkce_verifier'
+const VERIFIER_STORAGE_KEY = 'pfm.auth.pkce_verifier'
 
 describe('cognitoAuthService.completeGoogleLogin', () => {
   beforeEach(() => {

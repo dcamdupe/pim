@@ -1,6 +1,6 @@
-using Pim.Api.Data;
+using Pfm.Api.Data;
 
-namespace Pim.Api.Services.FileParsers;
+namespace Pfm.Api.Services.FileParsers;
 
 public interface IFileParser
 {

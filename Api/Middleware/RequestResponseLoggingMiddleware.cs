@@ -1,7 +1,7 @@
 using System.Text;
 using System.Text.RegularExpressions;
 
-namespace Pim.Api.Middleware;
+namespace Pfm.Api.Middleware;
 
 // Logs every request's verb/URL(+querystring)/body and every response's status code/size/body (truncated), at
 // Information level. Redacts the /login password field and the /transactions/file upload's raw content.

@@ -1,6 +1,6 @@
 # Architecture diagrams
 
-Two diagrams covering the overall structure of PIM.
+Two diagrams covering the overall structure of PFM.
 
 **Format:** [draw.io / diagrams.net](https://www.diagrams.net/) XML (`.drawio`). Each diagram has a
 matching `.svg` export in this folder so it's viewable directly on GitHub/in an editor without the
